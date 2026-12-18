@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pressure &amp; Pearls — a deep-sea card duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sea">
+  <div id="bubbles" aria-hidden="true"></div>
+
+  <header id="hud-top">
+    <div class="fighter foe">
+      <div class="face" id="foe-face">🦑</div>
+      <div class="fighter-meta">
+        <div class="fighter-name">THE LEVIATHAN</div>
+        <div class="life-row"><span class="heart">♥</span><span id="foe-life">24</span>
+          <span class="pearls" id="foe-pearls">○○○○○○</span></div>
+      </div>
+    </div>
+    <div id="title-chip">
+      <div id="game-name">PRESSURE <span>&amp;</span> PEARLS</div>
+      <div id="round-label">ROUND 1 / 8 · win lanes, steal pearls, sink the beast</div>
+    </div>
+    <div class="fighter you">
+      <div class="fighter-meta right">
+        <div class="fighter-name">YOU · DIVER</div>
+        <div class="life-row"><span class="pearls" id="you-pearls">○○○○○○</span>
+          <span id="you-life">24</span><span class="heart">♥</span></div>
+      </div>
+      <div class="face" id="you-face">🤿</div>
+    </div>
+  </header>
+
+  <section id="foe-hand-wrap">
+    <div class="hand-label">LEVIATHAN'S HAND — face up, read its plan</div>
+    <div id="foe-hand"></div>
+    <div id="intent">👁 Intent: it hungers for the <b>Reef</b></div>
+  </section>
+
+  <main id="lanes"></main>
+
+  <section id="banner">Pick a card, then a lane. Chain the same suit for <b>+2 power</b>.</section>
+
+  <section id="you-hand-wrap">
+    <div id="oxygen"></div>
+    <div id="you-hand"></div>
+    <div id="controls">
+      <button id="end-turn">END TURN ⏎</button>
+      <button id="restart">↻ R</button>
+      <button id="mute">🔊 M</button>
+    </div>
+  </section>
+  <footer id="keys">Keys <b>1–5</b> card · <b>A S D</b> lane · <b>Enter</b> end turn · <b>R</b> restart · mouse: click card, click lane</footer>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <div id="ov-kicker">A DEEP-SEA CARD DUEL</div>
+      <h1 id="ov-title">PRESSURE<br><span>&amp; PEARLS</span></h1>
+      <p id="ov-text">Three lanes. One oxygen tank. A leviathan that shows its hand.
+        Win a lane to steal a pearl and bite its life. Chain matching suits for +2 power.
+        Sink it to <b>0 ♥</b> — or hold more pearls after 8 rounds.</p>
+      <div id="ov-suits">
+        <span class="suit-chip pearl">● PEARL</span>
+        <span class="suit-chip coral">▲ CORAL</span>
+        <span class="suit-chip kelp">◆ KELP</span>
+        <span class="suit-chip abyss">■ ABYSS</span>
+      </div>
+      <button id="ov-play">▶ &nbsp;DIVE IN</button>
+      <div id="ov-keys">mouse or keys 1–5 + A S D · Enter ends turn</div>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
